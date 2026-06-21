@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story — Smash Burger Republic</title>
+  <meta name="description" content="Why we started Smash Burger Republic — one griddle, fresh beef, and a refusal to cut corners. The journey from idea to open kitchen." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23E11900'/><text x='50' y='70' font-size='60' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>R</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#0B0B0C', coal:'#141416', surface:'#1C1C1F', line:'#2A2A2E', primary:'#E11900', flame:'#FF6A00', gold:'#F5B301', cream:'#FAFAF7', muted:'#A1A1AA' },
+      fontFamily: { display:['"Bebas Neue"','Impact','sans-serif'], body:['Inter','system-ui','sans-serif'] },
+      maxWidth: { '8xl':'88rem' } }}};
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="font-body antialiased">
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav scrolled" data-nav>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-gold focus:text-ink focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+    <nav class="max-w-8xl mx-auto px-5 lg:px-8 h-[72px] flex items-center justify-between" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2 min-w-0" aria-label="Smash Burger Republic home">
+        <span class="grid place-items-center w-9 h-9 rounded-lg bg-primary text-white font-display text-2xl leading-none pt-1">R</span>
+        <span class="headline text-lg sm:text-2xl tracking-wide whitespace-nowrap">SMASH<span class="text-primary">BURGER</span>REPUBLIC</span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-9">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="menu.html">Menu</a></li>
+        <li><a class="nav-link" href="story.html" aria-current="page">Our Story</a></li>
+        <li><a class="nav-link" href="order.html">Order</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="order.html" class="hidden sm:inline-flex btn btn-primary relative">Order Now
+          <span data-cart-count class="hidden absolute -top-2 -right-2 bg-gold text-ink text-xs font-extrabold w-5 h-5 grid place-items-center rounded-full">0</span>
+        </a>
+        <button data-burger class="lg:hidden grid place-items-center w-11 h-11 rounded-lg border border-line text-cream" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div data-scrim class="hidden fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm lg:hidden"></div>
+  <aside id="mobile-drawer" data-drawer class="drawer fixed top-0 right-0 z-[56] h-full w-[82%] max-w-sm bg-coal border-l border-line p-6 lg:hidden">
+    <div class="flex items-center justify-between mb-10">
+      <span class="headline text-2xl">MENU</span>
+      <button data-drawer-close class="grid place-items-center w-11 h-11 rounded-lg border border-line" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="flex flex-col gap-1">
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="index.html">Home</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="menu.html">Menu</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="story.html">Our Story</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="order.html">Order</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="contact.html">Contact</a></li>
+    </ul>
+    <a href="order.html" data-drawer-close class="btn btn-primary w-full mt-8">Order Now</a>
+  </aside>
+
+  <main id="main" class="pt-[72px]">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="relative py-20 lg:py-28 border-b border-line overflow-hidden">
+    <div class="absolute inset-0 -z-10 opacity-30">
+      <img data-food src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1600&q=70" alt="" aria-hidden="true" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/80 to-ink"></div>
+    </div>
+    <div class="max-w-8xl mx-auto px-5 lg:px-8">
+      <p class="kicker mb-4">Est. 2023 · Shoreditch</p>
+      <h1 class="headline text-6xl sm:text-8xl max-w-4xl">WE DON'T JUST MAKE BURGERS.<br><span class="text-flame-grad">WE SMASH THEM.</span></h1>
+      <p class="text-lg text-cream/75 mt-6 max-w-2xl">One griddle, fresh beef, and a stubborn refusal to cut corners. This is how the Republic started.</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOUNDER STORY ===================== -->
+  <section class="py-20 lg:py-28">
+    <div class="max-w-8xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal order-2 lg:order-1">
+        <p class="kicker mb-4">The Founder</p>
+        <h2 class="headline text-5xl sm:text-6xl mb-6">FROM A BACKYARD GRILL TO A FLATTOP</h2>
+        <div class="space-y-5 text-lg text-cream/80">
+          <p>It started with a cheap cast-iron press and a Sunday obsession. Our founder, Marcus, spent years chasing the perfect smash — that lacy, caramelized crust you only get when fresh beef hits a screaming-hot flattop.</p>
+          <p>Friends kept turning up "just to say hi" around lunchtime. Then strangers. The backyard couldn't keep up. So we found a small corner unit in Shoreditch, knocked the wall down to open the kitchen, and decided we'd only ever do one thing — and do it properly.</p>
+          <p>No freezers. No heat lamps. No shortcuts. Just prime chuck, a hot griddle, and a queue that tells us we're doing it right.</p>
+          <p class="text-gold font-semibold">"If we wouldn't serve it to our own family, it doesn't leave the pass." — Marcus, Founder</p>
+        </div>
+      </div>
+      <div class="reveal order-1 lg:order-2" data-delay="1">
+        <div class="relative rounded-3xl overflow-hidden border border-line">
+          <img data-food loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="Founder and team working the open kitchen flattop" class="w-full h-full object-cover aspect-[4/5]" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VALUES ===================== -->
+  <section class="py-20 lg:py-28 bg-coal border-y border-line">
+    <div class="max-w-8xl mx-auto px-5 lg:px-8">
+      <div class="max-w-2xl mb-12 reveal">
+        <p class="kicker mb-4">What We Stand For</p>
+        <h2 class="headline text-5xl sm:text-7xl">OUR VALUES</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="card p-6 reveal" data-delay="0">
+          <span class="headline text-5xl text-gold">01</span>
+          <h3 class="headline text-2xl mt-3 mb-1">Fresh Ingredients</h3>
+          <p class="text-muted text-sm">Delivered daily. If it's not fresh, it's not on the pass.</p>
+        </div>
+        <div class="card p-6 reveal" data-delay="1">
+          <span class="headline text-5xl text-gold">02</span>
+          <h3 class="headline text-2xl mt-3 mb-1">No Frozen Meat</h3>
+          <p class="text-muted text-sm">Never have, never will. Prime chuck, smashed to order.</p>
+        </div>
+        <div class="card p-6 reveal" data-delay="2">
+          <span class="headline text-5xl text-gold">03</span>
+          <h3 class="headline text-2xl mt-3 mb-1">Local Sourcing</h3>
+          <p class="text-muted text-sm">Farms, bakers and brewers from our own neighbourhood.</p>
+        </div>
+        <div class="card p-6 reveal" data-delay="3">
+          <span class="headline text-5xl text-gold">04</span>
+          <h3 class="headline text-2xl mt-3 mb-1">Community First</h3>
+          <p class="text-muted text-sm">Your local smash spot. We know our regulars by name.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TIMELINE ===================== -->
+  <section class="py-20 lg:py-28">
+    <div class="max-w-4xl mx-auto px-5 lg:px-8">
+      <div class="text-center mb-14 reveal">
+        <p class="kicker justify-center mb-4">The Journey</p>
+        <h2 class="headline text-5xl sm:text-7xl">MILESTONES</h2>
+      </div>
+      <ol class="relative border-l-2 border-line ml-3 space-y-10">
+        <li class="reveal pl-8 relative">
+          <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-primary border-4 border-ink"></span>
+          <span class="headline text-3xl text-gold">2021</span>
+          <h3 class="headline text-2xl mt-1">The Backyard Era</h3>
+          <p class="text-muted mt-1">A cast-iron press, a garden, and a growing crowd of "neighbours".</p>
+        </li>
+        <li class="reveal pl-8 relative">
+          <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-primary border-4 border-ink"></span>
+          <span class="headline text-3xl text-gold">2023</span>
+          <h3 class="headline text-2xl mt-1">Opening Day</h3>
+          <p class="text-muted mt-1">We opened the doors in Shoreditch. Sold out by 8pm. Did it again the next day.</p>
+        </li>
+        <li class="reveal pl-8 relative">
+          <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-primary border-4 border-ink"></span>
+          <span class="headline text-3xl text-gold">2024</span>
+          <h3 class="headline text-2xl mt-1">100,000 Smashes</h3>
+          <p class="text-muted mt-1">Crossed 100,000 burgers smashed — every single one made to order.</p>
+        </li>
+        <li class="reveal pl-8 relative">
+          <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-gold border-4 border-ink"></span>
+          <span class="headline text-3xl text-gold">Today</span>
+          <h3 class="headline text-2xl mt-1">Still Smashing</h3>
+          <p class="text-muted mt-1">Same corner. Same griddle. Same promise. Come say hi.</p>
+        </li>
+      </ol>
+
+      <div class="grid grid-cols-3 gap-4 mt-16 text-center">
+        <div class="reveal card p-6"><span class="headline text-5xl text-flame">100k+</span><p class="text-muted text-sm mt-1">Burgers Smashed</p></div>
+        <div class="reveal card p-6" data-delay="1"><span class="headline text-5xl text-flame">1</span><p class="text-muted text-sm mt-1">Griddle, One Obsession</p></div>
+        <div class="reveal card p-6" data-delay="2"><span class="headline text-5xl text-flame">0</span><p class="text-muted text-sm mt-1">Freezers</p></div>
+      </div>
+
+      <div class="text-center mt-14 reveal">
+        <a href="order.html" class="btn btn-primary text-base px-8 py-4">Taste the Story</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-coal border-t border-line pt-16 pb-8">
+    <div class="max-w-8xl mx-auto px-5 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="grid place-items-center w-9 h-9 rounded-lg bg-primary text-white font-display text-2xl leading-none pt-1">R</span>
+            <span class="headline text-2xl">SMASH<span class="text-primary">BURGER</span>REPUBLIC</span>
+          </div>
+          <p class="text-muted text-sm max-w-xs">Flavor in every smash. Your local smash spot — fresh, never frozen, made to order.</p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" aria-label="Instagram" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="TikTok" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.1 1.7 3.7 3.8 4v2.4c-1.4.1-2.7-.3-3.8-1v6.1a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.5a3.1 3.1 0 1 0 2.2 3V3H16Z"/></svg></a>
+            <a href="#" aria-label="Facebook" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .3-1.5 1.6-1.5H17V2.5h-2.4C11.7 2.5 10.5 4 10.5 6.4V9H8.5v3h2v9h3.5v-9h2.4l.6-3H14Z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Visit Us</h3>
+          <address class="not-italic text-muted text-sm space-y-2">
+            <p>42 Flatiron Street<br>Shoreditch, London E1 6QL</p>
+            <p><a class="hover:text-gold transition" href="tel:+442071234567">+44 20 7123 4567</a></p>
+            <p><a class="hover:text-gold transition" href="mailto:hello@smashburgerrepublic.com">hello@smashburgerrepublic.com</a></p>
+          </address>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Opening Hours</h3>
+          <ul class="text-muted text-sm space-y-2">
+            <li class="flex justify-between gap-4"><span>Mon – Thu</span><span class="text-cream">11:30 – 22:00</span></li>
+            <li class="flex justify-between gap-4"><span>Fri – Sat</span><span class="text-cream">11:30 – 00:00</span></li>
+            <li class="flex justify-between gap-4"><span>Sunday</span><span class="text-cream">12:00 – 21:00</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Join the Republic</h3>
+          <p class="text-muted text-sm mb-4">Get exclusive deals and first dibs on new menu drops.</p>
+          <form data-demo-form class="flex flex-col gap-3">
+            <label for="news-email" class="sr-only">Email address</label>
+            <input id="news-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com" class="field" />
+            <button type="submit" class="btn btn-primary w-full text-sm">Sign Up</button>
+            <p data-form-note class="hidden text-sm text-gold" role="status">Welcome to the Republic — check your inbox.</p>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-line mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+        <p>© <span data-year>2026</span> Smash Burger Republic. All rights reserved.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-gold transition">Privacy Policy</a>
+          <a href="#" class="hover:text-gold transition">Terms</a>
+          <a href="contact.html" class="hover:text-gold transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Now — Smash Burger Republic</title>
+  <meta name="description" content="Order Smash Burger Republic for collection or delivery. Order direct, or via Uber Eats, Deliveroo and Just Eat." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23E11900'/><text x='50' y='70' font-size='60' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>R</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { ink:'#0B0B0C', coal:'#141416', surface:'#1C1C1F', line:'#2A2A2E', primary:'#E11900', flame:'#FF6A00', gold:'#F5B301', cream:'#FAFAF7', muted:'#A1A1AA' },
+      fontFamily: { display:['"Bebas Neue"','Impact','sans-serif'], body:['Inter','system-ui','sans-serif'] },
+      maxWidth: { '8xl':'88rem' } }}};
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="font-body antialiased">
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav scrolled" data-nav>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:bg-gold focus:text-ink focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+    <nav class="max-w-8xl mx-auto px-5 lg:px-8 h-[72px] flex items-center justify-between" aria-label="Primary">
+      <a href="index.html" class="flex items-center gap-2 min-w-0" aria-label="Smash Burger Republic home">
+        <span class="grid place-items-center w-9 h-9 rounded-lg bg-primary text-white font-display text-2xl leading-none pt-1">R</span>
+        <span class="headline text-lg sm:text-2xl tracking-wide whitespace-nowrap">SMASH<span class="text-primary">BURGER</span>REPUBLIC</span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-9">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="menu.html">Menu</a></li>
+        <li><a class="nav-link" href="story.html">Our Story</a></li>
+        <li><a class="nav-link" href="order.html" aria-current="page">Order</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <a href="#start" class="hidden sm:inline-flex btn btn-primary relative">Order Now
+          <span data-cart-count class="hidden absolute -top-2 -right-2 bg-gold text-ink text-xs font-extrabold w-5 h-5 grid place-items-center rounded-full">0</span>
+        </a>
+        <button data-burger class="lg:hidden grid place-items-center w-11 h-11 rounded-lg border border-line text-cream" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div data-scrim class="hidden fixed inset-0 z-[55] bg-black/60 backdrop-blur-sm lg:hidden"></div>
+  <aside id="mobile-drawer" data-drawer class="drawer fixed top-0 right-0 z-[56] h-full w-[82%] max-w-sm bg-coal border-l border-line p-6 lg:hidden">
+    <div class="flex items-center justify-between mb-10">
+      <span class="headline text-2xl">MENU</span>
+      <button data-drawer-close class="grid place-items-center w-11 h-11 rounded-lg border border-line" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="flex flex-col gap-1">
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="index.html">Home</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="menu.html">Menu</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="story.html">Our Story</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="order.html">Order</a></li>
+      <li><a data-drawer-close class="block py-3 text-2xl headline border-b border-line" href="contact.html">Contact</a></li>
+    </ul>
+    <a href="#start" data-drawer-close class="btn btn-primary w-full mt-8">Order Now</a>
+  </aside>
+
+  <main id="main" class="pt-[72px]">
+
+  <!-- ===================== HEAD ===================== -->
+  <section class="py-14 lg:py-20 border-b border-line">
+    <div class="max-w-8xl mx-auto px-5 lg:px-8">
+      <p class="kicker mb-4">Collection or Delivery</p>
+      <h1 class="headline text-6xl sm:text-8xl">ORDER NOW</h1>
+      <p class="text-lg text-cream/70 mt-4 max-w-2xl">Smashed to order and ready when you are. Choose how you want it.</p>
+    </div>
+  </section>
+
+  <section id="start" class="py-16 lg:py-24 scroll-mt-24">
+    <div class="max-w-5xl mx-auto px-5 lg:px-8">
+
+      <!-- Toggle -->
+      <div class="flex justify-center gap-3 mb-12" role="group" aria-label="Order type">
+        <button data-mode="collection" class="btn btn-primary" aria-pressed="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+          Collection
+        </button>
+        <button data-mode="delivery" class="btn btn-ghost" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7zM7.5 18a1.5 1.5 0 1 0 0 .01M18 18a1.5 1.5 0 1 0 0 .01"/></svg>
+          Delivery
+        </button>
+      </div>
+
+      <!-- COLLECTION PANEL -->
+      <div data-mode-panel="collection" class="space-y-8">
+        <div class="card p-7 lg:p-9 text-center">
+          <h2 class="headline text-4xl mb-2">Skip the Queue</h2>
+          <p class="text-muted max-w-md mx-auto mb-7">Order ahead for collection and we'll have it smashed and bagged. Usually ready in 15–20 minutes.</p>
+          <div class="grid sm:grid-cols-3 gap-4 text-left mb-8">
+            <div class="bg-coal rounded-xl p-4 border border-line">
+              <span class="headline text-2xl text-gold">1.</span>
+              <p class="text-sm text-cream/80 mt-1">Build your order from the menu</p>
+            </div>
+            <div class="bg-coal rounded-xl p-4 border border-line">
+              <span class="headline text-2xl text-gold">2.</span>
+              <p class="text-sm text-cream/80 mt-1">Pay securely online</p>
+            </div>
+            <div class="bg-coal rounded-xl p-4 border border-line">
+              <span class="headline text-2xl text-gold">3.</span>
+              <p class="text-sm text-cream/80 mt-1">Collect from our open kitchen</p>
+            </div>
+          </div>
+          <a href="menu.html" class="btn btn-primary text-base px-8 py-4">Start Your Collection Order</a>
+          <p class="text-xs text-muted mt-4">Direct online checkout — connect your Stripe / ordering provider to go live.</p>
+        </div>
+      </div>
+
+      <!-- DELIVERY PANEL -->
+      <div data-mode-panel="delivery" class="space-y-8 hidden">
+        <div class="card p-7 lg:p-9">
+          <h2 class="headline text-4xl mb-2 text-center">Bring It To Me</h2>
+          <p class="text-muted text-center max-w-md mx-auto mb-7">We deliver within ~3 miles of Shoreditch through our partners. Tap your favourite.</p>
+
+          <div class="grid sm:grid-cols-3 gap-4">
+            <a href="#" class="group flex flex-col items-center justify-center gap-3 bg-coal border border-line rounded-2xl p-6 hover:border-gold transition">
+              <span class="headline text-2xl text-[#06C167]">Uber Eats</span>
+              <span class="text-xs text-muted group-hover:text-gold transition">Order on Uber Eats →</span>
+            </a>
+            <a href="#" class="group flex flex-col items-center justify-center gap-3 bg-coal border border-line rounded-2xl p-6 hover:border-gold transition">
+              <span class="headline text-2xl text-[#00CCBC]">Deliveroo</span>
+              <span class="text-xs text-muted group-hover:text-gold transition">Order on Deliveroo →</span>
+            </a>
+            <a href="#" class="group flex flex-col items-center justify-center gap-3 bg-coal border border-line rounded-2xl p-6 hover:border-gold transition">
+              <span class="headline text-2xl text-[#FF8000]">Just Eat</span>
+              <span class="text-xs text-muted group-hover:text-gold transition">Order on Just Eat →</span>
+            </a>
+          </div>
+
+          <div class="mt-8 pt-7 border-t border-line">
+            <h3 class="headline text-2xl mb-1">Prefer to order direct?</h3>
+            <p class="text-muted text-sm mb-4">Enter your postcode to check we deliver to you.</p>
+            <form data-demo-form class="flex flex-col sm:flex-row gap-3">
+              <label for="postcode" class="sr-only">Delivery postcode</label>
+              <input id="postcode" name="postcode" type="text" inputmode="text" autocomplete="postal-code" required placeholder="e.g. E1 6QL" class="field sm:flex-1" />
+              <button type="submit" class="btn btn-primary">Check Postcode</button>
+              <p data-form-note class="hidden text-sm text-gold sm:basis-full" role="status">Good news — we deliver to you. Direct ordering goes live when your provider is connected.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOCATION -->
+      <div class="grid lg:grid-cols-2 gap-8 mt-14">
+        <div class="card p-7">
+          <h2 class="headline text-3xl text-gold mb-5">Find Us</h2>
+          <ul class="space-y-4 text-cream/85">
+            <li class="flex gap-3"><svg width="22" height="22" class="text-flame shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10Z"/><circle cx="12" cy="11" r="2.5"/></svg><span>42 Flatiron Street, Shoreditch<br>London E1 6QL</span></li>
+            <li class="flex gap-3"><svg width="22" height="22" class="text-flame shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.5-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg><a href="tel:+442071234567" class="hover:text-gold transition">+44 20 7123 4567</a></li>
+            <li class="flex gap-3"><svg width="22" height="22" class="text-flame shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Mon–Thu 11:30–22:00<br>Fri–Sat 11:30–00:00 · Sun 12:00–21:00</span></li>
+          </ul>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shoreditch+London" target="_blank" rel="noopener" class="btn btn-ghost mt-6">Get Directions</a>
+        </div>
+        <div class="card overflow-hidden min-h-[300px]">
+          <iframe
+            title="Map showing Smash Burger Republic, Shoreditch, London"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.083%2C51.521%2C-0.069%2C51.527&layer=mapnik&marker=51.524%2C-0.076"
+            class="w-full h-full min-h-[300px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-coal border-t border-line pt-16 pb-8">
+    <div class="max-w-8xl mx-auto px-5 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="grid place-items-center w-9 h-9 rounded-lg bg-primary text-white font-display text-2xl leading-none pt-1">R</span>
+            <span class="headline text-2xl">SMASH<span class="text-primary">BURGER</span>REPUBLIC</span>
+          </div>
+          <p class="text-muted text-sm max-w-xs">Flavor in every smash. Your local smash spot — fresh, never frozen, made to order.</p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" aria-label="Instagram" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="TikTok" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.1 1.7 3.7 3.8 4v2.4c-1.4.1-2.7-.3-3.8-1v6.1a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.5a3.1 3.1 0 1 0 2.2 3V3H16Z"/></svg></a>
+            <a href="#" aria-label="Facebook" class="grid place-items-center w-10 h-10 rounded-lg border border-line hover:border-gold hover:text-gold transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .3-1.5 1.6-1.5H17V2.5h-2.4C11.7 2.5 10.5 4 10.5 6.4V9H8.5v3h2v9h3.5v-9h2.4l.6-3H14Z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Visit Us</h3>
+          <address class="not-italic text-muted text-sm space-y-2">
+            <p>42 Flatiron Street<br>Shoreditch, London E1 6QL</p>
+            <p><a class="hover:text-gold transition" href="tel:+442071234567">+44 20 7123 4567</a></p>
+            <p><a class="hover:text-gold transition" href="mailto:hello@smashburgerrepublic.com">hello@smashburgerrepublic.com</a></p>
+          </address>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Opening Hours</h3>
+          <ul class="text-muted text-sm space-y-2">
+            <li class="flex justify-between gap-4"><span>Mon – Thu</span><span class="text-cream">11:30 – 22:00</span></li>
+            <li class="flex justify-between gap-4"><span>Fri – Sat</span><span class="text-cream">11:30 – 00:00</span></li>
+            <li class="flex justify-between gap-4"><span>Sunday</span><span class="text-cream">12:00 – 21:00</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="headline text-xl text-gold mb-4">Join the Republic</h3>
+          <p class="text-muted text-sm mb-4">Get exclusive deals and first dibs on new menu drops.</p>
+          <form data-demo-form class="flex flex-col gap-3">
+            <label for="news-email" class="sr-only">Email address</label>
+            <input id="news-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com" class="field" />
+            <button type="submit" class="btn btn-primary w-full text-sm">Sign Up</button>
+            <p data-form-note class="hidden text-sm text-gold" role="status">Welcome to the Republic — check your inbox.</p>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-line mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+        <p>© <span data-year>2026</span> Smash Burger Republic. All rights reserved.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-gold transition">Privacy Policy</a>
+          <a href="#" class="hover:text-gold transition">Terms</a>
+          <a href="contact.html" class="hover:text-gold transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
